@@ -3,4 +3,4 @@ Here, I will explain how my CPU works and how you can write programs for it or e
 Those are some helpful article for you to work with my CPU
 
 ## Table of content
-* Setup
+* [Setup](../Setup)
